@@ -1,0 +1,167 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #fff; /* white background */
+    color: #2a2a2a;
+}
+
+/* Hero Section */
+.hero-banner {
+    background: #fff; /* white background */
+    color: #001f4d; /* dark blue heading */
+    text-align: center;
+    padding: 6rem 1rem 3rem 1rem;
+    border-radius: 0; /* remove rounded corners to align tech section */
+    box-shadow: none; /* remove shadow for clean transition */
+    position: relative;
+}
+
+.hero-banner h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.hero-banner h1 span {
+    color: #001f4d; /* dark blue span */
+}
+
+/* Orange shiny line under hero heading */
+.hero-banner .hero-line {
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(135deg, #ff7f50, #ffa500);
+    margin: 1rem auto 1.5rem auto;
+    border-radius: 2px;
+}
+
+/* Hero Content Box */
+.hero-content-box {
+    background: #333; /* dark gray box */
+    display: inline-block;
+    padding: 2rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+/* Paragraph inside hero content box */
+.hero-content-box p {
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+    color: #fff; /* white text inside box */
+}
+
+/* Buttons inside hero content box */
+.hero-content-box .btn {
+    background: linear-gradient(135deg, #7b63ff, #9b7aff); /* shiny purple */
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    margin: 0 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(123, 99, 255, 0.4);
+}
+
+.hero-content-box .btn:hover {
+    background: linear-gradient(135deg, #9b7aff, #7b63ff);
+    box-shadow: 0 6px 16px rgba(123, 99, 255, 0.5);
+}
+
+/* Section Engineered for Results */
+#tech {
+    padding: 2rem 1rem 4rem 1rem; /* closer to hero */
+    background: #fff;
+    color: #111;
+}
+
+/* Heading of tech section */
+#tech h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #001f4d; /* dark blue heading */
+    text-align: center;
+    position: relative;
+}
+
+/* Orange shiny line under Engineered for Results heading */
+#tech h2::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    margin: 0.5rem auto 1.5rem auto;
+    border-radius: 2px;
+}
+
+/* Text box under heading */
+.text-box {
+    background: #333; /* dark gray box */
+    padding: 1.2rem 1rem;
+    margin: 0.5rem auto 1rem auto;
+    max-width: 600px;
+    border-radius: 8px;
+    color: #fff; /* white text */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+/* Tech Cards */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 0.5rem; /* closer to text box */
+}
+
+.tech-card {
+    background: #333; /* dark gray */
+    border-radius: 12px;
+    padding: 1.8rem 1.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    color: #fff;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.tech-card h3, .tech-card p {
+    color: #fff; /* headings and paragraphs white */
+}
+
+/* Buttons inside tech section */
+#tech .btn {
+    background: linear-gradient(135deg, #7b63ff, #9b7aff); /* shiny purple */
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+}
+
+#tech .btn:hover {
+    background: linear-gradient(135deg, #9b7aff, #7b63ff); /* inverted hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-banner h1 {
+        font-size: 2rem;
+    }
+    .hero-banner p {
+        font-size: 1rem;
+    }
+}
