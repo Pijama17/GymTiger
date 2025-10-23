@@ -157,7 +157,7 @@
     <footer>
 <div class="container">
 <div class="footer-content">
-<div class="footer-brand">
+<div class="footer-brand"> 
 <a href="index.php" class="logo">
 <i class="fas fa-dumbbell"></i>
                         GYM TIGER

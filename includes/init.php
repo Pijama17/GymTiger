@@ -4,7 +4,7 @@ ob_start();
 
 // Session settings
 if (session_status() === PHP_SESSION_NONE) {
-    session_start([
+    session_start([ 
         'cookie_lifetime' => 86400,
         'cookie_httponly' => true,
         'use_strict_mode' => true

@@ -7,7 +7,7 @@ $input = json_decode(file_get_contents('php://input'), true);
 $productId = $input['product_id'] ?? 0;
 $action = $input['action'] ?? '';
 
-if (!isset($_SESSION['cart'])) {
+if (!isset($_SESSION['cart'])) { 
     $_SESSION['cart'] = [];
 }
 

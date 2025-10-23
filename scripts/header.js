@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
             text: "FREE WORLDWIDE SHIPPING", 
             icon: "fa-globe",
             colors: ["#00b894", "#0984e3"]
-        },
+        }, 
         { 
             text: "NEW COLLECTION LAUNCHED", 
             icon: "fa-fire",

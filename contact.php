@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $message = "Thank you! Your message has been sent successfully. We'll respond within 24 hours.";
             $messageClass = "success";
             $_POST = [];
-        } else {
+        } else { 
             $message = "Error: Something went wrong. Please try again.";
             $messageClass = "error";
         }

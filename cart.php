@@ -115,7 +115,7 @@ $total = $subtotal + $shipping + $tax; // Totaalbedrag
 
 <?php else: ?>
 <!-- Als de winkelwagen leeg is -->
-<div class="empty-cart">
+<div class="empty-cart"> 
 <i class="fas fa-shopping-cart"></i>
 <h2>Your cart is empty</h2>
 <p>Looks like you haven't added anything to your cart yet</p>

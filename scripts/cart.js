@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (this.classList.contains('minus')) {
                 quantity = Math.max(1, quantity - 1);
             } else {
-                quantity += 1;
+                quantity += 1; 
             }
             
             input.value = quantity;

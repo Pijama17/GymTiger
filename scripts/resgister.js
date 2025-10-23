@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', function() {
             e.preventDefault();
             alert('Password must be at least 8 characters long!');
             return false;
-        }
+        } 
         
         return true; 
     });

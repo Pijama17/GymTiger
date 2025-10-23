@@ -35,7 +35,7 @@ $stmt = $pdo->prepare("SELECT id FROM users WHERE email = ?");
 $stmt->execute([$formData['email']]);
 
 if ($stmt->rowCount() > 0) {
-$error = 'Email already registered';
+$error = 'Email already registered'; 
 } else {
                 // Hash password and create user
 $hashed_password = password_hash($password, PASSWORD_DEFAULT);

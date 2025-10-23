@@ -93,7 +93,7 @@ body {
 
 /* Orange shiny line under Engineered for Results heading */
 #tech h2::after {
-    content: "";
+    content: ""; 
     display: block;
     width: 120px;
     height: 4px;

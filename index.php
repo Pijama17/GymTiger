@@ -38,7 +38,7 @@ require_once 'includes/header.php';
       <h2>Engineered for Results</h2>
       <div class="text-box">
         Our apparel combines innovation, comfort, and endurance — built to move as hard as you do.
-      </div>
+      </div> 
 
       <div class="tech-grid">
         <div class="tech-card">
