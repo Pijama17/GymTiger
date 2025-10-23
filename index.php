@@ -32,7 +32,7 @@ require_once 'includes/header.php';
     </div>
   </section>
 
-  <!-- Technology -->
+  <!-- Technology --> 
   <main>
     <section class="section" id="tech">
       <h2>Engineered for Results</h2>

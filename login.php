@@ -13,7 +13,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $password = $_POST['password'];
 
     if (empty($email) || empty($password)) {
-        $error = 'Please fill in all fields';
+        $error = 'Please fill in all fields'; 
     } else {
         try {
             $stmt = $pdo->prepare("SELECT * FROM users WHERE email = ?");

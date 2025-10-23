@@ -111,7 +111,7 @@ $total = $subtotal + $shipping + $tax; // Totaalbedrag
 <a href="products.php"><i class="fas fa-arrow-left"></i> Continue Shopping</a>
 </div>
 </section>
-</div>
+</div> 
 
 <?php else: ?>
 <!-- Als de winkelwagen leeg is -->

@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
         mobileMenuToggle.addEventListener('click', function() {
             accountNav.style.display = accountNav.style.display === 'block' ? 'none' : 'block';
         }); 
-    }
+    } 
     
     // Add active class to clicked nav items
     const navLinks = document.querySelectorAll('.account-nav a');

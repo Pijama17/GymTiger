@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (password.length < 8) {
             e.preventDefault();
             alert('Password must be at least 8 characters long!');
-            return false;
+            return false; 
         } 
         
         return true; 

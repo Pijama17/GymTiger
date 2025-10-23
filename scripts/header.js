@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
             icon: "fa-globe",
             colors: ["#00b894", "#0984e3"]
         }, 
-        { 
+        {  
             text: "NEW COLLECTION LAUNCHED", 
             icon: "fa-fire",
             colors: ["#ff7675", "#e84393"] 

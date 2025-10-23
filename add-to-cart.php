@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $productId = $_POST['product_id'];
     
     // Check if product already exists in cart
-    $found = false;
+    $found = false; 
     foreach ($_SESSION['cart'] as &$item) { 
         if ($item['id'] == $productId) {
             $item['quantity'] += 1;

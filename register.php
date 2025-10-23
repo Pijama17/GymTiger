@@ -39,7 +39,7 @@ $error = 'Email already registered';
 } else {
                 // Hash password and create user
 $hashed_password = password_hash($password, PASSWORD_DEFAULT);
-$stmt = $pdo->prepare("INSERT INTO users (name, email, password) VALUES (?, ?, ?)");
+$stmt = $pdo->prepare("INSERT INTO users (name, email, password) VALUES (?, ?, ?)"); 
                 
 if ($stmt->execute([$formData['name'], $formData['email'], $hashed_password])) {
                     // Regenerate session ID for security

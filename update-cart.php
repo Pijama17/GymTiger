@@ -8,7 +8,7 @@ $productId = $input['product_id'] ?? 0;
 $action = $input['action'] ?? '';
 
 if (!isset($_SESSION['cart'])) { 
-    $_SESSION['cart'] = [];
+    $_SESSION['cart'] = []; 
 }
 
 $response = [

@@ -8,7 +8,7 @@ require_once __DIR__ . '/includes/init.php';
 $pageTitle = 'Products | Gym Tiger';
 require_once 'includes/header.php';
 // Database connection using PDO
-require_once 'includes/db_connect.php'; 
+require_once 'includes/db_connect.php';  
 
 // Make sure $pdo is used instead of $conn
 // If your db_connect.php currently defines $conn, replace it with this:

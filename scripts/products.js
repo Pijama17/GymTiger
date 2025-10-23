@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function() {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/x-www-form-urlencoded',
-            }, 
+            },  
             body: `product_id=${productId}&quantity=1&action=add`
         })
         .then(response => response.json())

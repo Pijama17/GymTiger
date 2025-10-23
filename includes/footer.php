@@ -152,7 +152,7 @@
             }
         }
     </style>
-</head>
+</head> 
 <body>
     <footer>
 <div class="container">
